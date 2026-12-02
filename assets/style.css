@@ -63,3 +63,4 @@ details.tipsec{background:#fff;border-radius:var(--r);padding:.75rem 1rem;margin
 .stoplist a{font-weight:600;flex:1}.stoplist .st{font-size:.8rem;color:var(--muted)}.stoplist .ok{color:var(--teal);font-weight:800}
 .ckbox{background:#fff;border-radius:var(--r);padding:1rem;margin:.6rem 0}.ckbox select{margin-bottom:.25rem}.bar2{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:.4rem 0 1rem}.bar2 i{display:block;height:100%;width:0;background:var(--teal)}
 .ckbox.done canvas{display:block;width:100%;max-width:22rem;margin:1rem auto;border-radius:var(--r)}#tmap{height:55vh;min-height:17rem;border-radius:var(--r);background:var(--line)}
+.bar a.prevb{background:#fff;color:var(--teal);border:1.5px solid var(--teal);padding:.55rem .8rem}.tabs button{padding:.9rem .25rem;font-size:.85rem}

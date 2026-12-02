@@ -16,7 +16,7 @@ if(grid){
 var me=HT.get();document.getElementById('hi').textContent='Hi, '+me.name;document.getElementById('pn').textContent=me.name;document.getElementById('pp').textContent='+91 '+me.phone.slice(0,5)+' '+me.phone.slice(5);
 document.getElementById('signout').onclick=function(){HT.out();location.replace('index.html')};
 function tab(n){['explore','walks','map','tips','profile'].forEach(function(x){document.getElementById('tab-'+x).hidden=x!==n});[].forEach.call(document.querySelectorAll('.tabs button'),function(b){if(b.dataset.t===n)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});scrollTo(0,0);if(n==='map'&&window.htShowMap)window.htShowMap()}
-[].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.onclick=function(){tab(b.dataset.t)}});
+[].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.onclick=function(){tab(b.dataset.t)}});var hh=location.hash.slice(1);if(['walks','map','tips','profile'].indexOf(hh)>-1)tab(hh);
 var mh=document.getElementById('maphost'),MU=window.HT_MAP_EMBED,lm=null,LU='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
 if(MU){var fr=el('iframe','mapframe');fr.src=MU;fr.title='Map of Heritage Trails sites';fr.loading='lazy';fr.setAttribute('allowfullscreen','');mh.appendChild(fr)}
 function loadL(cb){if(window.L)return cb();var c=document.createElement('link');c.rel='stylesheet';c.href=LU+'leaflet.min.css';document.head.appendChild(c);var j=document.createElement('script');j.src=LU+'leaflet.min.js';j.onload=cb;j.onerror=function(){mh.textContent='';mh.appendChild(el('p','note','The map could not load. Use the links below to open each site in Google Maps.'))};document.head.appendChild(j)}
@@ -27,7 +27,7 @@ var pts=[],groups={};S.forEach(function(s){if(s.lat){var k=s.lat+','+s.lng;(grou
 Object.keys(groups).forEach(function(k){var g=groups[k],s=g[0],p=[s.lat,s.lng];pts.push(p);
 var cls=s.trail==='old-town-temple-walk'?'t1':s.trail==='twin-hills-caves-walk'?'t2':'o',lab=s.trail?String(s.stop):'';
 var m=L.marker(p,{title:g.map(function(x){return x.name}).join(' and '),icon:L.divIcon({className:'pinwrap',html:'<span class="pin '+cls+'">'+lab+'</span>',iconSize:[30,30],iconAnchor:[15,15]})}).addTo(lm);
-var pop=el('div','pop');g.forEach(function(x){var d=el('div','popi');d.appendChild(el('strong',0,x.name));d.appendChild(el('div','m',x.type+', '+x.timings.split(' (')[0]));var a1=el('a',0,'Open site page');a1.href=url(x,x.trail);d.appendChild(a1);d.appendChild(document.createTextNode(' '));var a2=el('a',0,'Directions');a2.href='https://www.google.com/maps/dir/?api=1&destination='+x.lat+','+x.lng;a2.target='_blank';a2.rel='noopener';d.appendChild(a2);pop.appendChild(d)});m.bindPopup(pop)});
+var pop=el('div','pop');g.forEach(function(x){var d=el('div','popi');d.appendChild(el('strong',0,x.name));d.appendChild(el('div',0,x.tagline||((x.about||'').split('. ')[0].replace(/\.$/,'')+'.')));d.appendChild(el('div','m',x.type+', '+x.timings.split(' (')[0]));var a1=el('a',0,'Open site page');a1.href=url(x,x.trail);d.appendChild(a1);d.appendChild(document.createTextNode(' '));var a2=el('a',0,'Directions');a2.href='https://www.google.com/maps/dir/?api=1&destination='+x.lat+','+x.lng;a2.target='_blank';a2.rel='noopener';d.appendChild(a2);pop.appendChild(d)});m.bindPopup(pop)});
 Object.keys(TR).forEach(function(k){var l=trail(k).filter(function(x){return x.lat}).map(function(x){return[x.lat,x.lng]});if(l.length>1)L.polyline(l,{color:k==='old-town-temple-walk'?'#223B30':'#B58443',weight:3,dashArray:'6 8'}).addTo(lm)});
 if(pts.length)lm.fitBounds(pts,{padding:[30,30]});else lm.setView([20.2433,85.8390],12);setTimeout(function(){lm.invalidateSize()},50)})}
 window.htShowMap=drawMap;
@@ -61,7 +61,7 @@ document.getElementById('story').textContent=s.story||'The full story for this s
 var src=document.getElementById('source');src.href=s.sourceUrl;src.textContent=s.source;
 var t=q.get('trail')||s.trail,order=t?trail(t):S,i=order.indexOf(s),pager=document.getElementById('pager');
 if(t){var bar=document.getElementById('bar');bar.hidden=false;var st=el('div','stop');st.appendChild(el('b',0,TR[t]+': stop '+(i+1)+' of '+order.length));
-var dots=el('div','dots');order.forEach(function(x,j){dots.appendChild(el('i',j<=i?'on':''))});st.appendChild(dots);bar.appendChild(st);
+var dots=el('div','dots');order.forEach(function(x,j){dots.appendChild(el('i',j<=i?'on':''))});st.appendChild(dots);if(i>0){var pv=el('a','prevb','Previous');pv.href=url(order[i-1],t);bar.appendChild(pv)}bar.appendChild(st);
 var nx=el('a',0,i<order.length-1?'Next stop':'Finish');nx.href=i<order.length-1?url(order[i+1],t):'home.html';bar.appendChild(nx)}
 else{if(i>0){var p=el('a','prev','Previous: '+order[i-1].name);p.href=url(order[i-1]);pager.appendChild(p)}
 if(i<order.length-1){var n=el('a','next','Next: '+order[i+1].name);n.href=url(order[i+1]);pager.appendChild(n)}}
