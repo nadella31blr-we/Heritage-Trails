@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Heritage Trails</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head>
+<body class="detail"><div class="hero" id="hero"><a class="backbtn" href="home.html" aria-label="Back to all walks">&larr;</a><div class="ov"><span class="eyebrow">Self-guided walk</span><h1 id="tname">Loading</h1><p id="tblurb"></p></div></div>
+<main class="sheet"><div class="wrap" id="trail-page"><div class="chips static" id="tchips"></div><p class="note">Distance and time are estimates. Check the route on the day.</p>
+<h2>Route map</h2><div id="tmap"></div><h2>Stops in walking order</h2><ol class="stoplist" id="stops"></ol>
+<h2>Check in</h2><div class="ckbox"><p class="note" id="prog"></p><div class="bar2"><i id="barfill"></i></div>
+<label class="lbl" for="cs">Stop you are at</label><select id="cs" class="txt"><option value="">Choose a stop</option></select><p class="err" id="cerr" role="alert"></p><button class="btn" id="cbtn" type="button">Check in</button></div>
+<div class="ckbox done" id="done" hidden><h2>Walk complete</h2><p id="dmsg"></p><canvas id="badge" width="800" height="800" role="img" aria-label="Your walk completion badge"></canvas><button class="btn" id="dl" type="button">Download badge</button></div>
+<p><button class="link" id="reset" type="button">Clear my check-ins for this walk</button></p></div></main>
+<script src="data/sites.js"></script><script src="data/trails.js"></script><script src="assets/auth.js"></script><script src="assets/checkin-config.js"></script><script src="assets/app.js"></script><script src="assets/extra.js"></script></body></html>

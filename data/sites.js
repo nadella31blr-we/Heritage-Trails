@@ -19,14 +19,16 @@ window.SITES = [
   "image": "assets/img/banners/lingaraj.webp",
   "fallback": "assets/img/lingaraj-temple.svg",
   "imageAlt": "A tall stone temple tower rising above a cluster of smaller shrines, under a clear sky.",
-  "story": null,
+  "story": "Lingaraj Temple stands in the Old Town of Bhubaneswar and dates from the 11th century CE. It is a major Shiva temple, dedicated to Lord Shiva as Harihara, and it is one of the best-known examples of Kalinga temple architecture. On a walk through the temple city, it is the natural place to begin, because it shows the Kalinga style at its most famous.\n\nThis is an active place of worship, so its rules matter. Only Hindus may enter. Non-Hindu visitors use a viewing platform outside the wall. Cameras and mobile phones are prohibited inside the temple complex, although exterior photography is possible from the designated viewing areas.\n\nThe temple is open from 5:00 AM to 9:00 PM, but it closes between 12:30 PM and 3:30 PM, so plan your visit around the midday break. No entry fee is reported. Wear modest, traditional clothing and avoid shorts and sleeveless tops. Even from the viewing platform, take your time here before you move on to the next stop on the walk.",
   "imageCredit": "Banner artwork. Photo reference: Sanjeeb Behera 45, Wikimedia Commons.",
   "eyebrow": "THE TEMPLE CITY",
   "tagline": "An imposing Kalinga-style shrine at the heart of old Bhubaneswar.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Lingaraj_Temple_Bhubaneswar.jpg",
   "lat": 20.23833,
   "lng": 85.83361,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Closed 12:30 PM to 3:30 PM. Only Hindus may enter, so use the viewing platform. Phones and cameras are not allowed inside.",
+  "audio": null
  },
  {
   "id": "mukteswar-temple",
@@ -48,14 +50,16 @@ window.SITES = [
   "image": "assets/img/banners/mukteswar.webp",
   "fallback": "assets/img/mukteswar-temple.svg",
   "imageAlt": "An ornate carved torana gateway framing the Mukteswar temple complex.",
-  "story": null,
+  "story": "Mukteswar Temple is in the Old Town of Bhubaneswar and dates from around the 10th century CE. It is known for its carved arched gateway, called a torana, as well as its stone carvings and Kalinga temple architecture. Begin at the gateway and then move slowly around the temple, looking closely at the carving on the stone.\n\nThe temple lies close to Parasurameswar Temple, so the two are easy to visit one after the other on the same walk. Mukteswar is open from 6:00 AM to 7:00 PM, and Odisha Tourism lists no entry fee.\n\nGeneral monument photography is permitted under ASI rules, but restrictions may apply to tripods and professional equipment, so check at the site if you plan to bring either. There is no confirmed compulsory dress code, although modest clothing is recommended. It is a good place to learn what to look for in Kalinga temple architecture before you visit the larger temples nearby. Allow enough time to walk around the whole temple rather than only the gateway.",
   "imageCredit": "Banner artwork. Photo reference: Sangram Keshari Senapati, Wikimedia Commons.",
   "eyebrow": "THE GEM OF ODISHA",
   "tagline": "A celebrated stone gateway and richly carved tenth-century shrine.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Mukteswar_Temple_in_Bhubaneswar_Old_Town.jpg",
   "lat": 20.2427,
   "lng": 85.84039,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Start at the carved gateway. Wear modest clothing. Tripods and professional equipment may need permission.",
+  "audio": null
  },
  {
   "id": "rajarani-temple",
@@ -77,14 +81,16 @@ window.SITES = [
   "image": "assets/img/banners/rajarani.webp",
   "fallback": "assets/img/rajarani-temple.svg",
   "imageAlt": "The warm sandstone tower and sculpted exterior of Rajarani Temple.",
-  "story": null,
+  "story": "Rajarani Temple is in Rajarani Colony in Bhubaneswar and dates from the 11th century CE. It is known for its sandstone construction, its detailed sculptures and its distinctive Kalinga-style architecture. Unlike the working temples in the Old Town, it is visited as a monument, so you can take your time looking at the stone and the sculptures.\n\nThe temple is open from 6:00 AM to 7:00 PM. The entry fee is Rs 20 for Indians and Rs 250 for foreigners, so keep some cash or a payment option ready. Still photography is permitted within the monument complex, but tripods and professional shoots require permission.\n\nThere is no strict religious dress code here. Comfortable, modest clothing is recommended, and you will probably want comfortable shoes for walking around the grounds. On the Old Town Temple Walk it is the last stop, which makes it a good place to slow down and compare what you have seen at Lingaraj, Mukteswar and the other temples along the way. Allow about as much time here as you gave the larger temples earlier in the walk.",
   "imageCredit": "Banner artwork. Photo reference: Amartyabag, Wikimedia Commons.",
   "eyebrow": "SCULPTED IN STONE",
   "tagline": "A graceful sandstone temple known for its sculptural detail.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Rajarani_Temple_Side_View.jpg",
   "lat": 20.24344,
   "lng": 85.84352,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Entry is Rs 20 for Indians and Rs 250 for foreigners. Wear comfortable shoes for the grounds.",
+  "audio": null
  },
  {
   "id": "udayagiri-caves",
@@ -106,14 +112,16 @@ window.SITES = [
   "image": "assets/img/banners/udayagiri-khandagiri.webp",
   "fallback": "assets/img/udayagiri-caves.svg",
   "imageAlt": "Rock-cut cave chambers and sculpted stone facades in the twin hills.",
-  "story": null,
+  "story": "The Udayagiri Caves are rock-cut caves on the Udayagiri Hills in Bhubaneswar. They date from the 2nd century BCE and are associated with Jain monks during the reign of King Kharavela. Two features are especially important: Rani Gumpha and the Hathigumpha inscription. They are good places to look for if you want to understand why the hills matter for the history of Odisha.\n\nThe caves share their timing with Khandagiri, and the complex is open from 8:00 AM to 5:00 PM. The research sheet lists free entry, but check at the gate, because fees at protected monuments can change. Photography is permitted under the general rules for ASI protected monuments.\n\nThere is no compulsory dress code. Wear comfortable clothing and walking shoes, because you will be walking and climbing around rock-cut chambers. Udayagiri and Khandagiri are linked in the Twin Hills Caves Walk, so plan to see both on the same visit. Start early in the day to give yourself time on both hills, and keep to the marked paths.",
   "imageCredit": "Banner artwork. Photo reference: Debu 05, Wikimedia Commons.",
   "eyebrow": "CARVED INTO THE HILLS",
   "tagline": "Ancient rock-cut caves connected with the Jain tradition and Kharavela.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Khandagiri-Udyagiri-1_-group_of_cave_temples,_Odisha,_India.jpg",
   "lat": 20.26283,
   "lng": 85.78603,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Wear walking shoes for the climb and start early, before the heat. Check the gate for any entry fee.",
+  "audio": null
  },
  {
   "id": "khandagiri-caves",
@@ -135,14 +143,16 @@ window.SITES = [
   "image": "assets/img/banners/udayagiri-khandagiri.webp",
   "fallback": "assets/img/khandagiri-caves.svg",
   "imageAlt": "Rock-cut cave chambers and sculpted stone facades in the twin hills.",
-  "story": null,
+  "story": "The Khandagiri Caves are part of the ancient rock-cut cave complex on the Khandagiri Hills in Bhubaneswar. They date from the 2nd century BCE and are associated with Jain monastic life and the history of King Kharavela. Together with the nearby Udayagiri Caves, they make up one of the oldest heritage groups in the city.\n\nKhandagiri and Udayagiri share one timing, and the complex is open from 8:00 AM to 5:00 PM. The research sheet lists free entry, but check at the gate in case fees apply. Photography is permitted under the general rules for ASI protected monuments.\n\nThere is no compulsory dress code. Comfortable clothing and walking shoes are recommended, because the caves are on a hillside and the ground can be uneven. On the Twin Hills Caves Walk it is the second stop, after Udayagiri. Allow enough time to explore at an easy pace, bring water, and avoid the hottest part of the day if you can. Keep to the marked paths and respect the caves as historic monuments, so that they remain in good condition for later visitors.",
   "imageCredit": "Banner artwork. Photo reference: Debu 05, Wikimedia Commons.",
   "eyebrow": "CARVED INTO THE HILLS",
   "tagline": "Ancient rock-cut caves connected with the Jain tradition and Kharavela.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Khandagiri-Udyagiri-1_-group_of_cave_temples,_Odisha,_India.jpg",
   "lat": 20.26283,
   "lng": 85.78603,
-  "coordNote": "Shares one pin with Udayagiri; the two hills are about 150 to 200 m apart."
+  "coordNote": "Shares one pin with Udayagiri; the two hills are about 150 to 200 m apart.",
+  "tip": "The hillside is uneven, so wear walking shoes and carry water. Check the gate for any entry fee.",
+  "audio": null
  },
  {
   "id": "parasurameswar-temple",
@@ -164,14 +174,16 @@ window.SITES = [
   "image": "assets/img/banners/parasurameswar.webp",
   "fallback": "assets/img/parasurameswar-temple.svg",
   "imageAlt": "Parasurameswar Temple, showing its compact stone shrine and sculpted tower.",
-  "story": null,
+  "story": "Parasurameswar Temple stands in the Old Town of Bhubaneswar, near Mukteswar Temple, and dates from the 7th century CE. It is an early surviving temple in the city and is noted for its early Kalinga temple architecture and its stone carvings. Because it is among the earliest temples you will see, it helps you notice how the style developed in the temples built later.\n\nThe temple is open from 6:00 AM to 7:00 PM, and entry is free. General ASI monument photography rules apply, but restrictions can differ, so verify them at the site before you take out a tripod or any professional equipment.\n\nThere is no confirmed compulsory dress code. Modest clothing is recommended, and it is a sensible choice here as in all of the temples in the Old Town. Because Parasurameswar is so close to Mukteswar, you can walk from one to the other in a few minutes. On the Old Town Temple Walk it is the third stop. Spend a little time here looking at the carvings before you continue, rather than treating it only as a short pause between two larger temples.",
   "imageCredit": "Banner artwork. Photo reference: Balaji, Wikimedia Commons.",
   "eyebrow": "EARLY KALINGA ARCHITECTURE",
   "tagline": "An early surviving temple that reveals the evolution of Kalinga design.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Parasurameswar_Temple.jpg",
   "lat": 20.24313,
   "lng": 85.83905,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "It is a short walk from Mukteswar Temple. Wear modest clothing.",
+  "audio": null
  },
  {
   "id": "ananta-vasudeva-temple",
@@ -193,14 +205,16 @@ window.SITES = [
   "image": "assets/img/banners/ananta-vasudeva.webp",
   "fallback": "assets/img/ananta-vasudeva-temple.svg",
   "imageAlt": "Ananta Vasudeva Temple seen across the Bindu Sagar water tank.",
-  "story": null,
+  "story": "Ananta Vasudeva Temple stands near Bindusagar in the Old Town of Bhubaneswar and dates from the 13th century CE. It is a prominent Vaishnavite temple dedicated to the forms of Vishnu represented as Balabhadra, Jagannath and Subhadra. Many of the older temples in the Old Town are Shaiva, so this Vaishnavite temple adds a different tradition to your walk.\n\nThe temple is open from 6:00 AM to 9:00 PM, and Odisha Tourism lists no entry fee. It is a place of worship, so please be respectful. Photography is prohibited. Wear modest, respectful traditional clothing.\n\nOn the Old Town Temple Walk it is the second stop, after Lingaraj Temple. Its position near the sacred waters of Bindusagar makes it an easy stop to reach from Lingaraj. Because photography is not allowed, it is worth putting your phone away and taking in what you see. Visit in the morning or in the evening, when the temple is open and the day is cooler, and give yourself time to observe the temple quietly before moving on to the rest of the walk.",
   "imageCredit": "Banner artwork. Photo reference: Radosław Botev / Fundacja Nomos, Wikimedia Commons.",
   "eyebrow": "THE VAISHNAVA SHRINE",
   "tagline": "A historic temple beside the sacred waters of Bindu Sagar.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Bhubaneshwar_-_Bindu_Sagar_pond_with_Brahma_temple_-_view_to_Ananta_Vasudeva_Temple.jpg",
   "lat": 20.24061,
   "lng": 85.83578,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Photography is not allowed here. Wear modest, respectful clothing.",
+  "audio": null
  },
  {
   "id": "dhauli-shanti-stupa-and-ashokan-rock-edicts",
@@ -222,14 +236,16 @@ window.SITES = [
   "image": "assets/img/banners/dhauli.webp",
   "fallback": "assets/img/dhauli-shanti-stupa-and-ashokan-rock-edicts.svg",
   "imageAlt": "The white domed Shanti Stupa standing on the green Dhauli hillside.",
-  "story": null,
+  "story": "Dhauli, in the Dhauli Hills near Bhubaneswar, is associated with the Kalinga War and Emperor Ashoka. The hill has two main attractions that belong to very different periods: Ashokan rock edicts from the 3rd century BCE and the white Shanti Stupa, which dates from the 1970s. Seeing them side by side shows how the same hill has been given meaning in different ages.\n\nThe site is open from 6:00 AM to 6:00 PM, and Odisha Tourism lists no entry fee. Photography and videography are permitted in the outer areas. Drone photography requires permission, so do not fly one without it.\n\nWear modest, casual clothing. You must remove your footwear before you enter the main stupa platform, so wear shoes that are easy to take off and put on again. Dhauli is outside the main part of the city, so it is not part of the walking trails. Plan to reach it by auto or cab and set aside time for both the edicts and the stupa. Late afternoon is a good time to visit, but allow enough time to see everything before the site closes at 6:00 PM.",
   "imageCredit": "Banner artwork. Photo reference: Psubhashish, Wikimedia Commons.",
   "eyebrow": "A LANDMARK OF PEACE",
   "tagline": "A memorial landscape associated with the Kalinga War and Ashoka.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Dhauli_Peace_Pagoda.jpg",
   "lat": 20.19239,
   "lng": 85.83945,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Remove your footwear before the main stupa platform. Drones need permission. It is outside the city, so take an auto or cab.",
+  "audio": null
  },
  {
   "id": "chausathi-yogini-temple",
@@ -251,11 +267,13 @@ window.SITES = [
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkp6jMm2a2WIKi7NRr34Knwvj-rc6TkSoYoXJoR-r9Nw&s=10",
   "fallback": "assets/img/chausathi-yogini-temple.svg",
   "imageAlt": "Chausathi Yogini Temple, Bhubaneswar",
-  "story": null,
+  "story": "The Chausathi Yogini Temple is in Hirapur, near Bhubaneswar, and dates from the 9th century CE. It is a rare circular, open-to-the-sky shrine dedicated to the sixty-four Yoginis, and it is associated with the Tantric tradition. Its round shape and open roof make it very different from the tall temples of the Old Town.\n\nThe temple is open from 6:00 AM to 6:00 PM, and Odisha Tourism lists no entry fee. Still photography is permitted around the temple. Flash photography inside is restricted, and tripods and commercial filming require permission.\n\nWear modest clothing that covers your shoulders and knees, and remove your footwear outside the temple. Because Hirapur lies outside the central part of Bhubaneswar, this site is not on the walking trails. Plan to visit by auto or cab and tell the driver to wait if you can. Because the shrine is open to the sky, the weather affects the visit, so carry water and sun protection. Allow enough time to walk around the circle at your own pace and to look at the shrine closely, rather than treating it as a quick stop on the way to somewhere else.",
   "imageCredit": null,
   "lat": 20.22652,
   "lng": 85.8756,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Cover your shoulders and knees and remove your footwear. The shrine is open to the sky, so carry water and sun protection. Take an auto or cab.",
+  "audio": null
  },
  {
   "id": "odisha-state-museum",
@@ -277,14 +295,16 @@ window.SITES = [
   "image": "assets/img/banners/state-museum.webp",
   "fallback": "assets/img/odisha-state-museum.svg",
   "imageAlt": "The entrance facade of the Odisha State Museum with a landscaped forecourt.",
-  "story": null,
+  "story": "The Odisha State Museum was established in 1932 and stands in the Lewis Road and Kalpana Square area of Bhubaneswar. It preserves the history and culture of Odisha through archaeology, sculptures, manuscripts, art and other collections. For a visitor who has walked through the temples and caves, it is a good place to see the objects and records that explain what you have seen.\n\nThe museum is open from 10:00 AM to 5:00 PM. It is closed on Mondays and on state public holidays, so check the day before you go. Entry costs Rs 20 for adults, Rs 10 for students and children, and Rs 100 for foreigners.\n\nPhotography is listed among the museum's facilities, but there may be restrictions inside particular galleries, and camera charges should be confirmed at the ticket counter. There is no specific dress code, and normal, respectful clothing is appropriate. The museum is not part of the walking trails, so plan to reach it by auto or cab. Allow enough time to see the collections properly, and consider visiting after the temples so that the objects make more sense to you.",
   "imageCredit": "Banner artwork. Photo reference: Hemant_sahu_Raj, Wikimedia Commons.",
   "eyebrow": "THE STORY OF ODISHA",
   "tagline": "A place to explore the region’s history, archaeology and cultural collections.",
   "creditUrl": "https://commons.wikimedia.org/wiki/File:Odisha_State_Museum.jpg",
   "lat": 20.2562,
   "lng": 85.8415,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Closed on Mondays and state holidays. Entry is Rs 20 for adults. Check camera rules at the ticket counter.",
+  "audio": null
  },
  {
   "id": "museum-of-tribal-arts-artifacts-tribal-museum",
@@ -306,11 +326,13 @@ window.SITES = [
   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6yNzJFCUpixPCVGXnoinFLrJoIhODt9zMUA1Vj5UK0A&s=10",
   "fallback": "assets/img/museum-of-tribal-arts-artifacts-tribal-museum.svg",
   "imageAlt": "Museum of Tribal Arts & Artifacts (Tribal Museum), Bhubaneswar",
-  "story": null,
+  "story": "The Museum of Tribal Arts and Artifacts, also called the Tribal Museum, was established in 1953 and stands in the CRP Square area of Bhubaneswar. It displays traditional attire, jewellery, tools, musical instruments, artefacts and recreated tribal huts from Odisha's indigenous communities. It shows another side of Odisha's heritage, alongside the temples and caves covered elsewhere in the guide.\n\nThe museum is open from 10:00 AM to 5:00 PM and is closed on Mondays. Entry costs Rs 10 for Indians and Rs 100 for foreigners.\n\nPhotography is restricted. It is prohibited inside the museum halls and building, but you may take photographs in the open-air courtyard. Please follow this rule carefully, because it applies to all the exhibits in the halls. There is no specific compulsory dress code, but respectful clothing is recommended. The museum is not on the walking trails, so plan to reach it by auto or cab. Allow time to look at the recreated tribal huts and the displays of tools and musical instruments, and to read the information given with each display, which will help you understand how the objects were made and used.",
   "imageCredit": null,
   "lat": null,
   "lng": null,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Closed on Mondays. No photography inside the halls, but the open courtyard is fine.",
+  "audio": null
  },
  {
   "id": "regional-museum-of-natural-history",
@@ -332,10 +354,12 @@ window.SITES = [
   "image": "https://odishatourism.gov.in/documents/35730/56024/east-od-Regional-Museum-of-Natural-History-banner.webp/cfdcad3b-af1b-1e58-984c-1f2900506192?version=1.0&t=1784108333911",
   "fallback": "assets/img/regional-museum-of-natural-history.svg",
   "imageAlt": "Regional Museum of Natural History, Bhubaneswar",
-  "story": null,
+  "story": "The Regional Museum of Natural History was established in 2004 and stands at Acharya Vihar in Bhubaneswar. It focuses on the biodiversity and natural history of Odisha and nearby regions, with galleries and educational exhibits. It is a good change of pace after the temples and caves, and it suits families and school groups as well as other visitors.\n\nThe museum is open from 10:00 AM to 5:00 PM. It is closed on Mondays and on state government holidays, so check the day before you plan to go. Odisha Tourism lists free entry.\n\nPersonal photography without flash is permitted in most galleries. Professional filming requires written permission. There is no specific dress code, and normal, comfortable clothing is appropriate. The museum is not on the walking trails, so plan to reach it by auto or cab. Allow enough time to move through the galleries without rushing, and read the explanations given with the exhibits, because they are written for visitors who want to learn about the natural world of the region. If you are visiting with children, plan some time to talk about what you see in each gallery.",
   "imageCredit": null,
   "lat": null,
   "lng": null,
-  "coordNote": null
+  "coordNote": null,
+  "tip": "Closed on Mondays and state holidays. Photography without flash is allowed in most galleries.",
+  "audio": null
  }
 ];

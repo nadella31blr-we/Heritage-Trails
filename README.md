@@ -28,5 +28,15 @@ Style guide from the team: forest green #223B30, sandstone #B58443, warm ivory #
 ## Photos
 Photo links come from the research sheet. Record each photo's credit and licence in `imageCredit` before publishing (US05 criteria).
 
+
+## Sprint 1 features (all eight stories)
+- US01 and US02: site data from the research sheet and a reusable site page (photo, story, hours, entry rules, previous/next). Stories are drafts written from the sheet and must be checked.
+- US03: Map tab with pins, popups and directions.
+- US04: Walks tab and a page for each walk (`trail.html`) with distance and time estimates, stop list and route map.
+- US05: banners, alt text and credits.
+- US07: Listen on every site page. A computer voice reads the story until recorded audio is added (`audio` field in `data/sites.js`, for example a Google Drive link), and the transcript is always shown.
+- US08: check-in on each walk page (blank stop rejected, completion message, downloadable badge). Check-ins are kept on the device. To save them to a Google Form and sheet, fill in `assets/checkin-config.js`.
+- US11: Tips tab (hours, entry, photography, dress, safety, food links) and a tip box on each site page.
+
 ## Sprint 1 progress
 - Mon 16 to Tue 17 Nov (APDG3-28): reusable site page template with photo, story, hours, entry rules and previous/next links, redesigned with an app-style layout.

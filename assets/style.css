@@ -54,3 +54,12 @@ body:not(.detail):not(.login){padding-bottom:4.5rem}.out{background:#fff;color:v
 .maplist{list-style:none;margin:0 0 2rem;padding:0}.maplist li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}.maplist a{font-weight:600}
 .pinwrap{background:none;border:0}.pin{width:30px;height:30px;border-radius:50%;background:#223B30;color:#F6F1E5;border:2px solid #F6F1E5;display:grid;place-items:center;font:800 .85rem/1 Aptos,"Plus Jakarta Sans",system-ui,sans-serif;box-shadow:0 1px 5px #0007}.pin.t2{background:#B58443;color:#232722}.pin.o{background:#5B5F57}
 .pop{min-width:11rem}.popi+.popi{margin-top:.6rem;padding-top:.6rem;border-top:1px solid var(--line)}.popi a{font-weight:600}
+#story{white-space:pre-line}
+.tipbox{background:#fff;border-left:5px solid var(--gold);border-radius:var(--r);padding:.8rem 1rem;margin:1.25rem 0 0}.tipbox p{margin:.2rem 0 0}
+.cta.alt{background:#fff;color:var(--teal);border:1.5px solid var(--teal);margin-top:.6rem}
+.player .prow{display:flex;gap:.5rem;flex-wrap:wrap}.pbtn{border:1.5px solid var(--teal);background:#fff;color:var(--teal);font:inherit;font-weight:600;padding:.5rem 1rem;border-radius:999px;cursor:pointer}.player audio{width:100%}
+details.tipsec{background:#fff;border-radius:var(--r);padding:.75rem 1rem;margin:.6rem 0}details.tipsec summary{font-weight:800;cursor:pointer}.tl{margin:.6rem 0 0;padding-left:1.1rem}.tl li{margin:.35rem 0}.tr{white-space:pre-line}
+.stoplist{list-style:none;margin:0;padding:0}.stoplist li{display:flex;align-items:center;gap:.8rem;padding:.8rem 0;border-bottom:1px solid var(--line)}.stoplist .n2{flex:0 0 2rem;height:2rem;border-radius:50%;background:var(--teal);color:var(--bg);display:grid;place-items:center;font-weight:800}
+.stoplist a{font-weight:600;flex:1}.stoplist .st{font-size:.8rem;color:var(--muted)}.stoplist .ok{color:var(--teal);font-weight:800}
+.ckbox{background:#fff;border-radius:var(--r);padding:1rem;margin:.6rem 0}.ckbox select{margin-bottom:.25rem}.bar2{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:.4rem 0 1rem}.bar2 i{display:block;height:100%;width:0;background:var(--teal)}
+.ckbox.done canvas{display:block;width:100%;max-width:22rem;margin:1rem auto;border-radius:var(--r)}#tmap{height:55vh;min-height:17rem;border-radius:var(--r);background:var(--line)}

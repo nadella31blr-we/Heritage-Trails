@@ -15,7 +15,7 @@ var grid=document.getElementById('grid');
 if(grid){
 var me=HT.get();document.getElementById('hi').textContent='Hi, '+me.name;document.getElementById('pn').textContent=me.name;document.getElementById('pp').textContent='+91 '+me.phone.slice(0,5)+' '+me.phone.slice(5);
 document.getElementById('signout').onclick=function(){HT.out();location.replace('index.html')};
-function tab(n){['explore','map','profile'].forEach(function(x){document.getElementById('tab-'+x).hidden=x!==n});[].forEach.call(document.querySelectorAll('.tabs button'),function(b){if(b.dataset.t===n)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});scrollTo(0,0);if(n==='map'&&window.htShowMap)window.htShowMap()}
+function tab(n){['explore','walks','map','tips','profile'].forEach(function(x){document.getElementById('tab-'+x).hidden=x!==n});[].forEach.call(document.querySelectorAll('.tabs button'),function(b){if(b.dataset.t===n)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});scrollTo(0,0);if(n==='map'&&window.htShowMap)window.htShowMap()}
 [].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.onclick=function(){tab(b.dataset.t)}});
 var mh=document.getElementById('maphost'),MU=window.HT_MAP_EMBED,lm=null,LU='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
 if(MU){var fr=el('iframe','mapframe');fr.src=MU;fr.title='Map of Heritage Trails sites';fr.loading='lazy';fr.setAttribute('allowfullscreen','');mh.appendChild(fr)}
