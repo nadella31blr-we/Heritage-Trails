@@ -4,6 +4,7 @@ var S=window.SITES||[],TL=window.TRAILS||[],q=new URLSearchParams(location.searc
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
 function site(id){return S.filter(function(s){return s.id===id})[0]}
 function trl(id){return TL.filter(function(t){return t.id===id})[0]}
+function driveDirect(u){var m=/drive\.google\.com\/file\/d\/([\w-]+)/.exec(u)||/drive\.google\.com\/open\?id=([\w-]+)/.exec(u);return m?'https://drive.google.com/uc?export=download&id='+m[1]:u}
 function dist(t){return t.distanceM>=1000?(t.distanceM/1000).toFixed(1)+' km':t.distanceM+' m'}
 function img(s,c){var i=el('img',c);i.alt=s.imageAlt||s.name;i.loading='lazy';i.src=s.image||s.fallback;i.onerror=function(){i.onerror=null;i.src=s.fallback};return i}
 function chips(t,host){[t.stops.length+' stops','About '+dist(t),'About '+t.minutes+' min'].forEach(function(x){host.appendChild(el('span','chip',x))})}
@@ -26,7 +27,7 @@ var sp=document.getElementById('site-page');
 if(sp){var s=site(q.get('site'));if(s){
 var h=document.getElementById('info').previousElementSibling,box=el('div','tipbox');box.appendChild(el('strong',0,'Tip before you go'));box.appendChild(el('p',0,s.tip));h.parentNode.insertBefore(box,h);
 var pl=el('div','player');pl.appendChild(el('h2',0,'Listen'));
-if(s.audio){var au=el('audio');au.controls=true;au.preload='none';au.src=s.audio;pl.appendChild(au)}
+if(s.audio){var au=el('audio');au.controls=true;au.preload='none';au.src=driveDirect(s.audio);pl.appendChild(au)}
 else if(window.speechSynthesis){var row=el('div','prow'),pb=el('button','pbtn','Play'),ps=el('button','pbtn','Pause'),st=el('button','pbtn','Stop');[pb,ps,st].forEach(function(b){b.type='button';row.appendChild(b)});pl.appendChild(row);
 var speak=function(){speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(s.story.replace(/\s+/g,' '));u.lang='en-IN';u.rate=.95;u.onend=function(){pb.textContent='Play'};speechSynthesis.speak(u);pb.textContent='Replay'};
 pb.onclick=function(){if(speechSynthesis.paused)speechSynthesis.resume();else speak()};ps.onclick=function(){speechSynthesis.pause()};st.onclick=function(){speechSynthesis.cancel();pb.textContent='Play'};
