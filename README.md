@@ -38,5 +38,9 @@ Photo links come from the research sheet. Record each photo's credit and licence
 - US08: check-in on each walk page (blank stop rejected, completion message, downloadable badge). Check-ins are kept on the device. To save them to a Google Form and sheet, fill in `assets/checkin-config.js`.
 - US11: Tips tab (hours, entry, photography, dress, safety, food links) and a tip box on each site page.
 
+## Sprint 2 features so far
+- US15: Share on WhatsApp and Copy link on every walk page. The link opens that walk after sign-in.
+- US10: Rate this walk (rating 1 to 5 required, comments optional) and a feedback summary page (`feedback.html`). Ratings are kept on the device. To collect every visitor's rating, link a Google Form and published sheet in `assets/feedback-config.js`.
+
 ## Sprint 1 progress
 - Mon 16 to Tue 17 Nov (APDG3-28): reusable site page template with photo, story, hours, entry rules and previous/next links, redesigned with an app-style layout.

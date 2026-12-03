@@ -1,5 +1,5 @@
 (function(){
-if(!HT.get()){location.replace('index.html');return}
+if(!HT.get()){try{sessionStorage.setItem('ht_next',location.pathname.split('/').pop()+location.search)}catch(e){}location.replace('index.html');return}
 var S=window.SITES||[],q=new URLSearchParams(location.search);
 var TR={'old-town-temple-walk':'Old Town Temple Walk','twin-hills-caves-walk':'Twin Hills Caves Walk'};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}

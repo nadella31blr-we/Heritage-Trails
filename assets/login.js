@@ -1,5 +1,6 @@
 (function(){
-if(HT.get()){location.replace('home.html');return}
+if(HT.get()){go();return}
+function go(){var n=null;try{n=sessionStorage.getItem('ht_next');sessionStorage.removeItem('ht_next')}catch(e){}location.replace(n&&/^[a-z-]+\.html(\?[\w=&%.-]*)?$/.test(n)?n:'home.html')}
 var FB=window.HT_FIREBASE,sheet=document.getElementById('sheet'),st={},timer;
 function loadFB(cb){if(window.firebase&&firebase.auth){if(!firebase.apps.length)firebase.initializeApp(FB);return cb()}
 var u=['https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js','https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js'],i=0;
@@ -34,7 +35,7 @@ b.onpaste=function(e){var d=(e.clipboardData.getData('text')||'').replace(/\D/g,
 function check(){var v=boxes.map(function(b){return b.value}).join('');err.textContent='';
 if(v.length<6){err.textContent='Enter all 6 digits.';return}
 if(Date.now()-st.at>3e5){err.textContent='This code has expired. Tap Resend code.';return}
-function ok(){var n=HT.users()[st.phone];if(n){if(!HT.set({phone:st.phone,name:n}))return err.textContent='Your browser is blocking storage. Allow it to sign in.';location.replace('home.html')}else nameScreen()}
+function ok(){var n=HT.users()[st.phone];if(n){if(!HT.set({phone:st.phone,name:n}))return err.textContent='Your browser is blocking storage. Allow it to sign in.';go()}else nameScreen()}
 if(FB&&!st.demo){$('#vb').disabled=true;st.conf.confirm(v).then(ok).catch(function(e){$('#vb').disabled=false;if(e&&e.code==='auth/code-expired'){err.textContent='This code has expired. Tap Resend code.';return}bad()});return}
 if(v===st.code)return ok();bad();return;
 function bad(){st.tries--;boxes.forEach(function(b){b.value=''});boxes[0].focus();
@@ -50,5 +51,5 @@ var SL=[['Discover heritage sites','Temples, caves and museums of Bhubaneswar, w
 function onboard(i){
 show('<div class="dots2">'+SL.map(function(_,j){return'<i'+(j===i?' class="on"':'')+'></i>'}).join('')+'</div><h2 id="ot"></h2><p class="sub" id="od"></p><button class="btn" id="nx" type="button"></button><button class="link skip" id="sk" type="button">Skip</button>');
 $('#ot').textContent=SL[i][0];$('#od').textContent=SL[i][1];$('#nx').textContent=i<2?'Next':'Start exploring';
-$('#nx').onclick=function(){if(i<2)onboard(i+1);else location.replace('home.html')};$('#sk').onclick=function(){location.replace('home.html')};$('#nx').focus()}
+$('#nx').onclick=function(){if(i<2)onboard(i+1);else go()};$('#sk').onclick=function(){go()};$('#nx').focus()}
 phoneScreen()})();
